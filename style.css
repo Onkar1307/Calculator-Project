@@ -1,0 +1,65 @@
+.text-center{
+  text-align: center;
+}
+.bgblack{
+  background-color: black;
+}
+.mar-center{
+  
+  margin: auto;
+}
+.button{
+  background: linear-gradient(145deg, #f0f0f0, #dcdcdc);
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  font-size: 20px;
+  cursor: pointer;
+  min-width: 60px;
+  font-weight: bold;
+  color: #333;
+  box-shadow: 4px 4px 8px #b5b5b5, -4px -4px 8px #ffffff;
+  transition: all 0.2s ease-in-out;
+ 
+}
+.flex{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.flexcol{
+  flex-direction: column;
+}
+.container input{
+  padding: 10px;
+ margin: 20px;
+  border: 2px solid black;
+  font-size: 25px;
+}
+:hover button.button {
+  transform: scale(1.1);
+}
+input{
+  font-weight: bold;
+  text-align: right;
+  border: none;
+  border-radius: 12px;
+  background: #f9f9f9;
+  color: #333;
+  margin-bottom: 15px;
+  box-shadow: inset 4px 4px 8px #b5b5b5, inset -4px -4px 8px #ffffff;
+  outline: none; /* removes blue outline on click */
+  transition: all 0.2s ease-in-out
+}
+input:focus {
+  background: #ffffff;
+  box-shadow: inset 2px 2px 6px #bbb, inset -2px -2px 6px #fff;
+}
+
+/* Placeholder text style (optional) */
+input::placeholder {
+  color: #aaa;
+  font-size: 20px;
+}
